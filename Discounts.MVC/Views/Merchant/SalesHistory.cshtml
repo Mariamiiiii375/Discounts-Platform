@@ -1,0 +1,39 @@
+@model MerchantSalesHistoryDto
+@{
+    ViewData["Title"] = "Sales History";
+}
+
+<h1>Sales History</h1>
+
+<a asp-action="Dashboard" class="btn btn-secondary mb-3">Back to Dashboard</a>
+
+@if (Model.Purchases.Count == 0)
+{
+    <p class="text-muted">No sales yet.</p>
+}
+else
+{
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Customer</th>
+                <th>Discount</th>
+                <th>Code</th>
+                <th>Status</th>
+                <th>Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var p in Model.Purchases)
+            {
+                <tr>
+                    <td>@p.UserName</td>
+                    <td>@p.DiscountTitle</td>
+                    <td><code>@p.Code</code></td>
+                    <td>@p.Status</td>
+                    <td>@p.PurchasedAt.ToString("g")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

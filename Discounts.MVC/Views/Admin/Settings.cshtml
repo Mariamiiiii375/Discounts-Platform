@@ -1,0 +1,41 @@
+@model GlobalSettingsDto
+@{
+    ViewData["Title"] = "Global Settings";
+}
+
+<h1>Global Settings</h1>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">@TempData["Success"]</div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Settings" method="post">
+            <div asp-validation-summary="All" class="text-danger"></div>
+            <input type="hidden" asp-for="Id" />
+            <div class="form-group mb-2">
+                <label asp-for="ReservationDurationMinutes" class="control-label"></label>
+                <input asp-for="ReservationDurationMinutes" class="form-control" type="number" />
+                <span asp-validation-for="ReservationDurationMinutes" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-2">
+                <label asp-for="MerchantEditLimitHours" class="control-label"></label>
+                <input asp-for="MerchantEditLimitHours" class="form-control" type="number" />
+                <span asp-validation-for="MerchantEditLimitHours" class="text-danger"></span>
+            </div>
+            <div class="form-group mt-3">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

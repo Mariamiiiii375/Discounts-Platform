@@ -1,0 +1,17 @@
+/Users/mariami/RiderProjects/Discounts/Discounts.Persistence/bin/Debug/net8.0/Discounts.Persistence.deps.json
+/Users/mariami/RiderProjects/Discounts/Discounts.Persistence/bin/Debug/net8.0/Discounts.Persistence.runtimeconfig.json
+/Users/mariami/RiderProjects/Discounts/Discounts.Persistence/bin/Debug/net8.0/Discounts.Persistence.dll
+/Users/mariami/RiderProjects/Discounts/Discounts.Persistence/bin/Debug/net8.0/Discounts.Persistence.pdb
+/Users/mariami/RiderProjects/Discounts/Discounts.Persistence/bin/Debug/net8.0/Discounts.Domain.dll
+/Users/mariami/RiderProjects/Discounts/Discounts.Persistence/bin/Debug/net8.0/Discounts.Domain.pdb
+/Users/mariami/RiderProjects/Discounts/Discounts.Persistence/obj/Debug/net8.0/Discounts.Persistence.csproj.AssemblyReference.cache
+/Users/mariami/RiderProjects/Discounts/Discounts.Persistence/obj/Debug/net8.0/Discounts.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mariami/RiderProjects/Discounts/Discounts.Persistence/obj/Debug/net8.0/Discounts.Persistence.AssemblyInfoInputs.cache
+/Users/mariami/RiderProjects/Discounts/Discounts.Persistence/obj/Debug/net8.0/Discounts.Persistence.AssemblyInfo.cs
+/Users/mariami/RiderProjects/Discounts/Discounts.Persistence/obj/Debug/net8.0/Discounts.Persistence.csproj.CoreCompileInputs.cache
+/Users/mariami/RiderProjects/Discounts/Discounts.Persistence/obj/Debug/net8.0/Discount.2E340244.Up2Date
+/Users/mariami/RiderProjects/Discounts/Discounts.Persistence/obj/Debug/net8.0/Discounts.Persistence.dll
+/Users/mariami/RiderProjects/Discounts/Discounts.Persistence/obj/Debug/net8.0/refint/Discounts.Persistence.dll
+/Users/mariami/RiderProjects/Discounts/Discounts.Persistence/obj/Debug/net8.0/Discounts.Persistence.pdb
+/Users/mariami/RiderProjects/Discounts/Discounts.Persistence/obj/Debug/net8.0/Discounts.Persistence.genruntimeconfig.cache
+/Users/mariami/RiderProjects/Discounts/Discounts.Persistence/obj/Debug/net8.0/ref/Discounts.Persistence.dll

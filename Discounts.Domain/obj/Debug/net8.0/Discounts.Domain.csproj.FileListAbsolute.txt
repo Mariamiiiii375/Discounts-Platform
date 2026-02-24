@@ -1,0 +1,12 @@
+/Users/mariami/RiderProjects/Discounts/Discounts.Domain/bin/Debug/net8.0/Discounts.Domain.deps.json
+/Users/mariami/RiderProjects/Discounts/Discounts.Domain/bin/Debug/net8.0/Discounts.Domain.dll
+/Users/mariami/RiderProjects/Discounts/Discounts.Domain/bin/Debug/net8.0/Discounts.Domain.pdb
+/Users/mariami/RiderProjects/Discounts/Discounts.Domain/obj/Debug/net8.0/Discounts.Domain.csproj.AssemblyReference.cache
+/Users/mariami/RiderProjects/Discounts/Discounts.Domain/obj/Debug/net8.0/Discounts.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mariami/RiderProjects/Discounts/Discounts.Domain/obj/Debug/net8.0/Discounts.Domain.AssemblyInfoInputs.cache
+/Users/mariami/RiderProjects/Discounts/Discounts.Domain/obj/Debug/net8.0/Discounts.Domain.AssemblyInfo.cs
+/Users/mariami/RiderProjects/Discounts/Discounts.Domain/obj/Debug/net8.0/Discounts.Domain.csproj.CoreCompileInputs.cache
+/Users/mariami/RiderProjects/Discounts/Discounts.Domain/obj/Debug/net8.0/Discounts.Domain.dll
+/Users/mariami/RiderProjects/Discounts/Discounts.Domain/obj/Debug/net8.0/refint/Discounts.Domain.dll
+/Users/mariami/RiderProjects/Discounts/Discounts.Domain/obj/Debug/net8.0/Discounts.Domain.pdb
+/Users/mariami/RiderProjects/Discounts/Discounts.Domain/obj/Debug/net8.0/ref/Discounts.Domain.dll

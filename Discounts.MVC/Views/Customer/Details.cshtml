@@ -1,0 +1,82 @@
+@model DiscountDetailsDto
+@{
+    ViewData["Title"] = Model.Title;
+}
+
+<h1>@Model.Title</h1>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">@TempData["Success"]</div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<div class="row">
+    <div class="col-md-8">
+        <dl class="row">
+            <dt class="col-sm-3">Description</dt>
+            <dd class="col-sm-9">@Model.Description</dd>
+
+            <dt class="col-sm-3">Category</dt>
+            <dd class="col-sm-9">@Model.CategoryName</dd>
+
+            <dt class="col-sm-3">Merchant</dt>
+            <dd class="col-sm-9">@Model.MerchantName</dd>
+
+            <dt class="col-sm-3">Price</dt>
+            <dd class="col-sm-9">
+                <del>@Model.OriginalPrice.ToString("C")</del>
+                <strong class="text-success">@Model.DiscountedPrice.ToString("C")</strong>
+            </dd>
+
+            <dt class="col-sm-3">Valid Until</dt>
+            <dd class="col-sm-9">@Model.ValidUntil.ToString("d")</dd>
+
+            <dt class="col-sm-3">Coupons Left</dt>
+            <dd class="col-sm-9">@(Model.NumberOfCoupons == 0 ? "Sold" : Model.NumberOfCoupons.ToString())</dd>
+
+            @if (!string.IsNullOrEmpty(Model.Terms))
+            {
+                <dt class="col-sm-3">Terms</dt>
+                <dd class="col-sm-9">@Model.Terms</dd>
+            }
+        </dl>
+    </div>
+</div>
+
+@if (User.Identity?.IsAuthenticated == true && User.IsInRole("Customer"))
+{
+    var alreadyPurchased = ViewBag.AlreadyPurchased as bool? ?? false;
+    @if (alreadyPurchased)
+    {
+        <p class="text-info fw-bold mt-3">You have already purchased this discount. See <a asp-action="MyCoupons">My Coupons</a>.</p>
+    }
+    else if (Model.Status == DiscountStatus.Approved && Model.NumberOfCoupons > 0)
+    {
+        <div class="mt-3">
+            <form asp-action="Reserve" asp-route-discountId="@Model.Id" method="post" class="d-inline">
+                @Html.AntiForgeryToken()
+                <button type="submit" class="btn btn-warning">Reserve</button>
+            </form>
+            <form asp-action="Purchase" asp-route-discountId="@Model.Id" method="post" class="d-inline">
+                @Html.AntiForgeryToken()
+                <button type="submit" class="btn btn-success">Purchase Now</button>
+            </form>
+        </div>
+    }
+    else if (Model.NumberOfCoupons == 0)
+    {
+        <p class="text-danger fw-bold mt-3">Sold</p>
+    }
+}
+else
+{
+    <p class="text-muted mt-3"><a asp-controller="Account" asp-action="Login">Login</a> as Customer to reserve or purchase.</p>
+}
+
+<div class="mt-3">
+    <a asp-action="Browse">Back to List</a>
+</div>
